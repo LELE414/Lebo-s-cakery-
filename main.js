@@ -45,20 +45,6 @@ if($("send")){
   };
 }
 
-/* pop-up reveal effect */
-(function(){
-  if(window.matchMedia("(prefers-reduced-motion:reduce)").matches||!("IntersectionObserver" in window))return;
-  var sel=".lp-copy > *,.collage > img,.band > h2,.fcard,.fl,.flav > .lead,.about > *,.rv,.cta,.ph,details,.form,.how,.abt > *,.pull,.facts > div,.phead > *";
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){
-    if(!e.isIntersecting)return;var el=e.target;io.unobserve(el);
-    requestAnimationFrame(function(){el.classList.add("in")});
-    setTimeout(function(){el.classList.remove("pp","in");el.style.transitionDelay=""},1500+(parseInt(el.style.transitionDelay)||0));
-  })},{threshold:.1,rootMargin:"0px 0px -4% 0px"});
-  document.querySelectorAll(sel).forEach(function(el){
-    var n=0,p=el.previousElementSibling;while(p&&n<8){n++;p=p.previousElementSibling}
-    el.classList.add("pp");el.style.transitionDelay=(Math.min(n,6)*90)+"ms";io.observe(el);
-  });
-})();
 
 /* gallery: photo pop-up */
 var curPh="";
