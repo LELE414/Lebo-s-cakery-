@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lebo’s Cakery</title>
+<meta name="description" content="Handmade celebration cakes, cupcakes and scones from Lebo’s Cakery in Embalenhle Ext 19. Sweet creations made with passion and perfection.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+<header class="bar">
+  <a class="logo" href="index.html">Lebo’s Cakery</a>
+  <button class="burger" id="menu" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav id="nav" aria-label="Pages">
+    <a href="index.html" data-p="home">Home</a>
+    <a href="about.html" data-p="about">About</a>
+    <a href="gallery.html" data-p="gallery">Gallery</a>
+    <a href="faq.html" data-p="faq">FAQ</a>
+    <a class="nav-order" href="order.html" data-p="order">Order</a>
+  </nav>
+  <button class="cartbtn" id="cart-btn" type="button" aria-label="Open cart"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="n" id="cart-n"></span></button>
+</header>
+
+<main>
+<section id="home" class="page show">
+  <div class="lp-hero">
+    <div class="lp-in">
+      <div class="lp-copy">
+        <h1>Sweet creations made with passion and perfection</h1>
+        <p>Handmade cakes, cupcakes and scones, baked fresh to order and decorated just the way you imagine.</p>
+        <a class="btn" href="order.html">Order now</a><a class="btn ghost" href="gallery.html">View gallery</a>
+        <ul class="chips"><li>Freshly baked with love</li><li>Any design you want</li><li>Delivery available</li></ul>
+      </div>
+      <div class="collage">
+        <img class="c1" id="c1" src="lily-cake.jpg" alt="Pink lily cake">
+        <img class="c2" id="c2" src="red-ombre-cake.jpg" alt="Red rose cake">
+        <img class="c3" id="c3" src="ribbon-cake.jpg" alt="Burgundy ribbon cake">
+        <span class="chip">Made with love</span>
+      </div>
+    </div>
+  </div>
+  <div class="band feat">
+    <h2>Featured cakes</h2>
+    <div class="fcards">
+      <div class="fcard"><img id="f1" src="rose-gold-leaf-cake.jpg" alt="Red rose cake with gold leaf"><div><h3>Burgundy Rose Cake</h3><p>A cream cake dressed in deep red roses and delicate gold leaf.</p><button class="btn mini" type="button" data-add="Burgundy Rose Cake">Add to cart</button></div></div>
+      <div class="fcard"><img id="f2" src="two-tier-rosette-cake.jpg" alt="Two-tier cake with burgundy and cream roses"><div><h3>Two-Tier Rosette Cake</h3><p>Soft ombre buttercream with piped burgundy and cream roses.</p><button class="btn mini" type="button" data-add="Two-Tier Rosette Cake">Add to cart</button></div></div>
+      <div class="fcard"><img id="f3" src="rose-cupcakes.jpg" alt="Burgundy rose cupcakes"><div><h3>Rose Cupcakes</h3><p>Vanilla cupcakes with swirls of cream and a burgundy rose.</p><button class="btn mini" type="button" data-add="Rose Cupcakes">Add to cart</button></div></div>
+    </div>
+  </div>
+  <div class="band flav">
+    <h2>Our flavours</h2>
+    <p class="lead">Every cake can be made in any of these flavours. Do not see your favourite? Just ask us.</p>
+    <div class="flv"><div class="fl"><b>Vanilla</b><span>Soft, light and classic</span></div><div class="fl"><b>Chocolate</b><span>Rich and indulgent</span></div><div class="fl"><b>Red velvet</b><span>Smooth with cream cheese frosting</span></div><div class="fl"><b>Lemon</b><span>Fresh and zesty</span></div><div class="fl"><b>Strawberry</b><span>Sweet and fruity</span></div><div class="fl"><b>Carrot</b><span>Moist and gently spiced</span></div><div class="fl"><b>Coffee</b><span>Smooth and aromatic</span></div><div class="fl"><b>Caramel</b><span>Buttery and sweet</span></div></div>
+  </div>
+  <div class="band about">
+    <img class="about-img" id="about-img" src="red-ombre-cake.jpg" alt="Red ombre two-tier cake">
+    <div>
+      <h2>About Lebo’s Cakery</h2>
+      <p>Lebo’s Cakery began in a small home kitchen, with a love of baking and a wish to make every celebration feel special.</p>
+      <p>Today we specialise in celebration cakes, along with cupcakes and scones, all baked to order and decorated by hand.</p>
+    </div>
+  </div>
+<div class="band reviews">
+    <h2>What our customers say</h2>
+    <div class="rv-grid"><figure class="rv"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>The cake looked even better than I imagined, and everyone asked where it came from.</blockquote><figcaption>Lerato M.<small>Birthday cake</small></figcaption></figure><figure class="rv"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Our wedding cake was beautiful and tasted amazing. Ordering was easy from start to finish.</blockquote><figcaption>Sipho and Anele<small>Wedding cake</small></figcaption></figure><figure class="rv"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>The cupcakes were soft, fresh and gone in minutes. I will definitely be ordering again.</blockquote><figcaption>Naledi K.<small>Cupcakes</small></figcaption></figure></div>
+  </div>
+<div class="cta"><h2>Any design you want, we will bring it to life</h2><p>Tell us what you have in mind and we will bake it fresh for your special day.</p><a class="btn" href="order.html">Order now</a></div>
+</section>
+</main>
+
+<a class="wa-fab" id="wa-fab" target="_blank" rel="noopener" href="#" aria-label="Chat with us on WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 28Z"/></svg></a>
+
+<footer>
+  <div class="ft">
+    <div><a class="ft-logo" href="index.html">Lebo’s Cakery</a><p>Sweet creations made with passion and perfection.</p></div>
+    <div><h4>Quick links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="faq.html">FAQ</a></li><li><a href="order.html">Order</a></li></ul></div>
+    <div><h4>Cakes we offer</h4><ul><li>Celebration cakes</li><li>Birthday cakes</li><li>Anniversary cakes</li><li>Wedding cakes</li><li>Baby shower cakes</li><li>Cupcakes</li><li>Scones</li><li>Custom cakes</li></ul></div>
+    <div><h4>Contact us</h4><address>Embalenhle Ext 19. Collection details are shared when you order.</address><ul><li>WhatsApp: <a id="wa-foot" target="_blank" rel="noopener" href="#">Chat to us</a></li><li>Orders taken daily on WhatsApp</li></ul></div>
+  </div>
+  <p class="ft-copy">© Lebo’s Cakery. All cakes are baked to order.</p>
+</footer>
+
+<div id="hi" role="status"><button class="x" aria-label="Close" id="hi-x">×</button>Planning an event? Order a few days ahead to secure your date.</div>
+
+<div id="cookie" role="dialog" aria-label="Cookies">
+  <p>We use cookies to improve your experience and remember your choices. Do you accept?</p>
+  <div class="acts"><button class="btn ghost" id="c-no" type="button">Decline</button><button class="btn" id="c-yes" type="button">Accept</button></div>
+</div>
+
+<div class="ov drawer" id="ov-cart"><div class="panel" role="dialog" aria-label="Your cart">
+  <div class="pt"><h3>Your cart</h3><button class="x" data-close type="button" aria-label="Close">×</button></div>
+  <div id="cart-list"></div>
+  <div class="cf">
+    <label>Your name<input id="c-name" autocomplete="name"></label>
+    <label>Date needed<input id="c-date" type="date"></label>
+    <p class="err" id="c-err" role="alert"></p>
+    <a class="btn wa" id="cart-wa" target="_blank" rel="noopener" href="#">Send order on WhatsApp</a>
+    <button class="btn ghost" id="cart-clear" type="button">Clear cart</button>
+  </div>
+</div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="main.js"></script>
+</body>
+</html>
