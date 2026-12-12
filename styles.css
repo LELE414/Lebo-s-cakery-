@@ -1,0 +1,7 @@
+
+/* opening glitter (landing page only) */
+.glitter{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:50}
+.glitter i{position:absolute;top:-20px;display:block;width:var(--s);height:var(--s);border-radius:50%;opacity:0;background:radial-gradient(circle at 35% 30%,#fff 0,#f4f7fb 35%,#b9c2cd 70%,#8e99a6 100%);box-shadow:0 0 6px 1px #ffffffcc,0 0 12px 2px #c9d2dd88;animation:glfall var(--d) linear var(--l) forwards,gltwk .5s ease-in-out var(--l) infinite alternate}
+.glitter i.st{border-radius:0;box-shadow:none;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);background:linear-gradient(135deg,#fff,#c3ccd7 50%,#fff)}
+@keyframes glfall{0%{transform:translate3d(0,-20px,0) rotate(0);opacity:0}8%{opacity:1}85%{opacity:1}100%{transform:translate3d(var(--x),105vh,0) rotate(360deg);opacity:0}}
+@keyframes gltwk{from{filter:brightness(.9)}to{filter:brightness(1.8)}}
