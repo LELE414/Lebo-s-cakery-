@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gallery | Lebo’s Cakery</title>
+<meta name="description" content="A taste of our cakes and cupcakes.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="gallery">
+<header class="bar">
+  <a class="logo" href="index.html">Lebo’s Cakery</a>
+  <button class="burger" id="menu" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav id="nav" aria-label="Pages">
+    <a href="index.html" data-p="home">Home</a>
+    <a href="gallery.html" data-p="gallery">Gallery</a>
+    <a class="nav-order wa-order" href="#" target="_blank" rel="noopener">Order</a>
+  </nav>
+  </header>
+
+<main>
+<section id="gallery" class="page show">
+  <div class="phead"><h2>Gallery</h2>
+  <p class="lead">A taste of our work. Select a photo to view it larger.</p></div>
+  <div class="photos" id="photos"><button class="ph" type="button" data-name="Floral cream cake"><img src="gallery-1-floral-cream-cake.jpg" alt="Floral cream cake"></button><button class="ph" type="button" data-name="Vanilla sprinkle cake"><img src="gallery-2-vanilla-sprinkle-cake.jpg" alt="Vanilla sprinkle cake"></button><button class="ph" type="button" data-name="Chocolate layer cake"><img src="gallery-3-chocolate-layer-cake.jpg" alt="Chocolate layer cake"></button><button class="ph" type="button" data-name="Gold birthday cake"><img src="gallery-4-gold-birthday-cake.jpg" alt="Gold birthday cake"></button><button class="ph" type="button" data-name="Chocolate drip cake"><img src="gallery-5-chocolate-drip-cake.jpg" alt="Chocolate drip cake"></button><button class="ph" type="button" data-name="Vanilla cupcakes"><img src="gallery-6-vanilla-cupcakes.jpg" alt="Vanilla cupcakes"></button><button class="ph" type="button" data-name="Strawberry cupcakes"><img src="gallery-8-strawberry-cupcakes.jpg" alt="Strawberry cupcakes"></button><button class="ph" type="button" data-name="Chocolate macaron cake"><img src="gallery-9-chocolate-macaron-cake.jpg" alt="Chocolate macaron cake"></button></div>
+  <p class="note"><b>Please note:</b> the pictures shown here are examples only. We will use pictures selected from the client’s own work, or we can use our own pictures if that is what the client would like.</p>
+</section>
+</main>
+
+<a class="wa-fab" id="wa-fab" target="_blank" rel="noopener" href="#" aria-label="Chat with us on WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 28Z"/></svg></a>
+
+<footer>
+  <div class="ft">
+    <div><a class="ft-logo" href="index.html">Lebo’s Cakery</a><p>Sweet creations made with passion and perfection.</p></div>
+    <div><h4>Quick links</h4><ul><li><a href="index.html">Home</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="order.html">Order</a></li></ul></div>
+    <div><h4>Cakes we offer</h4><ul><li>Celebration cakes</li><li>Birthday cakes</li><li>Anniversary cakes</li><li>Wedding cakes</li><li>Baby shower cakes</li><li>Cupcakes</li><li>Scones</li><li>Custom cakes</li></ul></div>
+    <div><h4>Contact us</h4><address>Embalenhle Ext 19. Collection details are shared when you order.</address><ul><li>WhatsApp: <a id="wa-foot" target="_blank" rel="noopener" href="#">Chat to us</a></li><li>Orders taken daily on WhatsApp</li></ul></div>
+  </div>
+  <p class="ft-copy">© Lebo’s Cakery. All cakes are baked to order.</p>
+</footer>
+
+<div class="ov" id="ov-photo"><div class="pop" role="dialog" aria-label="Photo">
+  <img id="ph-img" alt=""><h3 id="ph-t"></h3>
+  <p>Like what you see? We can bake one just for you.</p>
+  <div class="acts"><a class="btn wa-order" href="#" target="_blank" rel="noopener" data-close>Order one like this</a><button class="btn ghost" data-close type="button">Close</button></div>
+</div></div>
+
+<div id="cookie" role="dialog" aria-label="Cookies">
+  <p>We use cookies to improve your experience and remember your choices. Do you accept?</p>
+  <div class="acts"><button class="btn ghost" id="c-no" type="button">Decline</button><button class="btn" id="c-yes" type="button">Accept</button></div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
